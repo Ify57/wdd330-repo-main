@@ -1,5 +1,5 @@
 const baseURL = import.meta.env.VITE_SERVER_URL;
-
+// console.log("Backend URL:", baseURL);
 const checkoutURL =
   "https://wdd330-backend-osp8.onrender.com/checkout";
 
